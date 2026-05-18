@@ -1,0 +1,62 @@
+# DB Guardian AI - Requirements
+# ================================
+# Production-ready anomaly detection system for database monitoring
+# Python 3.8+
+
+# Core Dependencies
+# -----------------
+
+# TensorFlow - Deep Learning Framework
+# Keras is included with TensorFlow 2.x
+tensorflow>=2.12.0
+
+# Numerical Computing
+numpy>=1.24.0
+
+# Data Processing and Analysis
+pandas>=2.0.0
+
+# Machine Learning Utilities
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Flask Web Framework
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Flask-SocketIO for WebSocket support
+flask-socketio>=5.3.0
+python-socketio>=5.9.0
+
+# MySQL Database Connector
+mysql-connector-python>=8.1.0
+
+# Eventlet for async support
+eventlet>=0.33.0
+
+# Logging
+# Python's built-in logging is used (no additional package needed)
+
+# Optional: Jupyter Support (for experimentation)
+# jupyter>=1.0.0
+# ipython>=8.0.0
+
+# Optional: Progress Bars
+# tqdm>=4.65.0
+
+# Optional: Model Export
+# h5py>=3.9.0 (comes with TensorFlow)
+
+# ============================================
+# Installation:
+# pip install -r requirements.txt
+# ============================================
+#
+# For GPU support, install tensorflow-gpu:
+# pip install tensorflow-gpu>=2.12.0
+#
+# Note: This project uses only CPU by default.
+# ============================================
